@@ -1,0 +1,15 @@
+// /* GLOBAL */
+@use "./style/common/mixin.scss";
+@use "./style/common/fonts.scss";
+@use "./style/common/global.scss";
+@use "./style/common/visually-hidden.scss";
+
+/* BLOCKS */
+@use "./style/blocks/page.scss";
+@use "./style/blocks/container.scss";
+@use "./style/blocks/header.scss";
+@use "./style/blocks/hero.scss";
+@use "./style/blocks/skills.scss";
+@use "./style/blocks/portfolio.scss";
+@use "./style/blocks/contacts.scss";
+@use "./style/blocks/footer.scss";

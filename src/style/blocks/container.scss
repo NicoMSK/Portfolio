@@ -1,0 +1,17 @@
+@import "/src/style/common/variables.scss";
+
+.container {
+  margin-inline: max(192px, (100% - 1920px) / 2);
+
+  @media (max-width: $desktop-1024) {
+    margin: 0 92px 0 92px;
+  }
+
+  @media (max-width: $tablet-795) {
+    margin: 0 65px 0 65px;
+  }
+
+  @media (max-width: $mobile-576) {
+    margin: 0 20px 0 20px;
+  }
+}

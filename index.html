@@ -15,12 +15,45 @@
   <header class="header">
     <div class="header__container container">
       <nav class="header__nav">
+        <button class="header__button-menu" type="button">
+          <span class="visually-hidden">Открыть меню</span>
+        </button>
         <ul class="header__list">
-          <li class="header__item">Портфолио</li>
-          <li class="header__item">Навыки</li>
-          <li class="header__item">Контакты</li>
+          <li class="header__item">
+            <a class="heacder__link" href="#skills-id">
+              Навыки
+            </a>
+          </li>
+          <li class="header__item">
+            <a class="heacder__link" href="#portfolio-id">
+              Портфолио
+            </a>
+          </li>
+          <li class="header__item">
+            <a class="heacder__link" href="#contacts-id">
+              Контакты
+            </a>
+          </li>
         </ul>
-        <button class="header__button" type="button">
+        <button class="header__button-theme" type="button">
+          <svg class="header__button-theme-svg" width="24" height="24" viewBox="0 0 14 14" fill="none"
+            xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M6.99984 9.33332C8.2885 9.33332 9.33317 8.28865 9.33317 6.99999C9.33317 5.71133 8.2885 4.66666 6.99984 4.66666C5.71117 4.66666 4.6665 5.71133 4.6665 6.99999C4.6665 8.28865 5.71117 9.33332 6.99984 9.33332Z"
+              stroke-width="1.16667" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M7 1.16666V2.33332" stroke-width="1.16667" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M7 11.6667V12.8334" stroke-width="1.16667" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M2.87598 2.87582L3.69848 3.69832" stroke-width="1.16667" stroke-linecap="round"
+              stroke-linejoin="round" />
+            <path d="M10.3018 10.3016L11.1243 11.1241" stroke-width="1.16667" stroke-linecap="round"
+              stroke-linejoin="round" />
+            <path d="M1.1665 7H2.33317" stroke-width="1.16667" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M11.6665 7H12.8332" stroke-width="1.16667" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M3.69848 10.3016L2.87598 11.1241" stroke-width="1.16667" stroke-linecap="round"
+              stroke-linejoin="round" />
+            <path d="M11.1243 2.87582L10.3018 3.69832" stroke-width="1.16667" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
           <span class="visually-hidden">Сменить тему</span>
         </button>
       </nav>
@@ -66,7 +99,7 @@
         </div>
       </div>
     </section>
-    <section class="skills">
+    <section class="skills" id="skills-id">
       <div class="skills__container container">
         <h3 class="skills__title">Мои навыки</h3>
         <ul class="skills__list">
@@ -151,7 +184,7 @@
         </ul>
       </div>
     </section>
-    <section class="portfolio">
+    <section class="portfolio" id="portfolio-id">
       <div class="portfolio__container container">
         <h3 class="portfolio__title">Ознакомьтесь с моим портфолио</h3>
         <p class="portfolio__text">Вот что я делал в прошлом</p>
@@ -192,7 +225,7 @@
         </ul>
       </div>
     </section>
-    <section class="contacts">
+    <section class="contacts" id="contacts-id">
       <div class="contacts__container container">
         <h3>Мои контакты</h3>
         <p>У вас есть какие-либо вопросы?</p>
