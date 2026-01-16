@@ -1,0 +1,41 @@
+.contact {
+  outline: 2px solid chartreuse;
+
+  display: flex;
+  justify-content: space-evenly;
+  gap: 20px;
+}
+
+.contact__link {
+  display: flex;
+  width: 42px;
+  height: 42px;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  transition: all 0.3s ease-in-out;
+
+  &--tg {
+    background-image: url("/src/icons/tgBlack.svg");
+
+    &:hover {
+      background-image: url("/src/icons/tg.svg");
+    }
+  }
+
+  &--git {
+    background-image: url("/src/icons/gitHub.svg");
+
+    &:hover {
+      filter: opacity(0.6);
+    }
+  }
+
+  &--gmail {
+    background-image: url("/src/icons/gmailBlack.svg");
+
+    &:hover {
+      background-image: url("/src/icons/gmail.svg");
+    }
+  }
+}

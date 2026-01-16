@@ -11,7 +11,7 @@ $main-font: "Poppins", "Arial", sans-serif;
 
 @include font-face(
   "Poppins",
-  500,
+  600,
   normal,
   url("@/fonts/Poppins-Medium.woff2") format("woff2")
 );

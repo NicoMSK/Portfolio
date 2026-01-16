@@ -1,0 +1,91 @@
+@import "/src/style/common/variables.scss";
+@import "/src/style/common/mixin.scss";
+@import "/src/style/common/fonts.scss";
+
+.hero__container {
+  outline: 3px dashed violet;
+
+  display: flex;
+  justify-content: space-between;
+}
+
+.hero__wrapper-text {
+  outline: 2px solid red;
+
+  max-width: 500px;
+}
+
+.hero__title {
+  @include title-basic($main-font, $black);
+
+  margin-bottom: 21px;
+  font-weight: 600;
+  line-height: 100%;
+  letter-spacing: -0.03em;
+
+  &--span {
+    display: block;
+  }
+}
+
+.hero__discription {
+  margin: 0;
+  margin-bottom: 28px;
+  font-size: 19px;
+  line-height: 145%;
+
+  &--span {
+    font-weight: 700;
+  }
+}
+
+.hero__list-links {
+  margin-bottom: 28px;
+  display: flex;
+  justify-content: space-evenly;
+  gap: 15px;
+}
+
+.hero__item-links {
+  display: flex;
+  border: 1px solid $black;
+  border-radius: 7px;
+}
+
+.hero__link-button {
+  padding: 15px 28px;
+  font-size: 15px;
+  line-height: 150%;
+  color: $black;
+  border-radius: 7px;
+  text-decoration: none;
+  transition: all 0.5s ease-in-out;
+
+  &--resume {
+    color: $white;
+    background-color: $black;
+
+    &:hover {
+      color: $black;
+      background-color: $white;
+    }
+  }
+
+  &--work {
+    &:hover {
+      color: $white;
+      background-color: $black;
+    }
+  }
+}
+
+.hero__wrapper-image {
+  outline: 2px solid blue;
+
+  display: flex;
+  flex: 1 0 auto;
+}
+
+.hero__img {
+  border-radius: 50%;
+}
