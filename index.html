@@ -15,12 +15,45 @@
   <header class="header">
     <div class="header__container container">
       <nav class="header__nav">
+        <button class="header__button-menu" type="button">
+          <span class="visually-hidden">Открыть меню</span>
+        </button>
         <ul class="header__list">
-          <li class="header__item">Портфолио</li>
-          <li class="header__item">Навыки</li>
-          <li class="header__item">Контакты</li>
+          <li class="header__item">
+            <a class="heacder__link" href="#skills-id">
+              Навыки
+            </a>
+          </li>
+          <li class="header__item">
+            <a class="heacder__link" href="#portfolio-id">
+              Портфолио
+            </a>
+          </li>
+          <li class="header__item">
+            <a class="heacder__link" href="#contacts-id">
+              Контакты
+            </a>
+          </li>
         </ul>
-        <button class="header__button" type="button">
+        <button class="header__button-theme" type="button">
+          <svg class="header__button-theme-svg" width="24" height="24" viewBox="0 0 14 14" fill="none"
+            xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M6.99984 9.33332C8.2885 9.33332 9.33317 8.28865 9.33317 6.99999C9.33317 5.71133 8.2885 4.66666 6.99984 4.66666C5.71117 4.66666 4.6665 5.71133 4.6665 6.99999C4.6665 8.28865 5.71117 9.33332 6.99984 9.33332Z"
+              stroke-width="1.16667" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M7 1.16666V2.33332" stroke-width="1.16667" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M7 11.6667V12.8334" stroke-width="1.16667" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M2.87598 2.87582L3.69848 3.69832" stroke-width="1.16667" stroke-linecap="round"
+              stroke-linejoin="round" />
+            <path d="M10.3018 10.3016L11.1243 11.1241" stroke-width="1.16667" stroke-linecap="round"
+              stroke-linejoin="round" />
+            <path d="M1.1665 7H2.33317" stroke-width="1.16667" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M11.6665 7H12.8332" stroke-width="1.16667" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M3.69848 10.3016L2.87598 11.1241" stroke-width="1.16667" stroke-linecap="round"
+              stroke-linejoin="round" />
+            <path d="M11.1243 2.87582L10.3018 3.69832" stroke-width="1.16667" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
           <span class="visually-hidden">Сменить тему</span>
         </button>
       </nav>
@@ -31,42 +64,59 @@
       <div class="hero__container container">
         <h1 class="visually-hidden">Сайт фронтенд разработчика Николая В.</h1>
         <div class="hero__wrapper-text">
-          <h2 class="hero__title">Здравствуйте, я Hикoлaй Bapюшин</h2>
-          <p class="hero__discription">Я { Front-End } разработчик
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse quam obcaecati placeat expedita nam eligendi
-            tempore in. Voluptatibus, libero doloremque.
+          <h2 class="hero__title">Здравствуйте,
+            <span class="hero__title--span">меня зовут</span>
+            Hикoлaй Bapюшин
+          </h2>
+          <p class="hero__discription">Я <span class="hero__discription--span">{ Frontend-разработчик }</span>,
+            создающий удобные и понятные интерфейсы.
+            Работаю с JavaScript, React и TypeScript, уделяю внимание логике, структуре и пользовательскому интерфейсу.
+            Постоянно развиваюсь и углубляю архитектурный подход.
           </p>
           <ul class="hero__list-links">
             <li class="hero__item-links">
-              <a class="hero__link-button hero__link-button--resume" href="#">Загрузить резюме</a>
+              <a class="hero__link-button hero__link-button--resume" href="#">
+                <svg class="hero__link-button--svg" width="14" height="14" viewBox="0 0 14 14" fill="none"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <path d="M7 8.75V1.75" stroke="currentColor" stroke-width="1.16667" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                  <path
+                    d="M12.25 8.75V11.0833C12.25 11.3928 12.1271 11.6895 11.9083 11.9083C11.6895 12.1271 11.3928 12.25 11.0833 12.25H2.91667C2.60725 12.25 2.3105 12.1271 2.09171 11.9083C1.87292 11.6895 1.75 11.3928 1.75 11.0833V8.75"
+                    stroke="currentColor" stroke-width="1.16667" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M4.0835 5.83337L7.00016 8.75004L9.91683 5.83337" stroke="currentColor" stroke-width="1.16667"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                Загрузить резюме
+              </a>
             </li>
             <li class="hero__item-links">
-              <a class="hero__link-button hero__link-button--work" href="#">Смотреть мои работы</a>
+              <a class="hero__link-button hero__link-button--work" href="#portfolio-id">Смотреть мои работы</a>
             </li>
           </ul>
           <ul class="hero__list-contact contact">
             <li class="contact__item">
-              <a class="contact__link" href="https://t.me/NicoEKX" target="_blank">
+              <a class="contact__link contact__link--tg" href="https://t.me/NicoEKX" target="_blank">
                 <span class="visually-hidden">Телеграмм</span>
               </a>
             </li>
             <li class="contact__item">
-              <a class="contact__link" href="https://github.com/NicoMSK" target="_blank">
+              <a class="contact__link contact__link--git" href="https://github.com/NicoMSK" target="_blank">
                 <span class="visually-hidden">Git-Hub</span></a>
             </li>
             <li class="contact__item">
-              <a class="contact__link" href="mailto:evik695@gmail.com">
+              <a class="contact__link contact__link--gmail" href="mailto:evik695@gmail.com">
                 <span class="visually-hidden">G-mail</span>
               </a>
             </li>
           </ul>
         </div>
         <div class="hero__wrapper-image">
-          <img class="hero__img" src="#" alt="Фото Николая" width="" height="">
+          <img class="hero__img" src="./src/foto/фото-резюме.jpeg" alt="Фото Николая" loading="lazy" width="228"
+            height="228">
         </div>
       </div>
     </section>
-    <section class="skills">
+    <section class="skills" id="skills-id">
       <div class="skills__container container">
         <h3 class="skills__title">Мои навыки</h3>
         <ul class="skills__list">
@@ -151,7 +201,7 @@
         </ul>
       </div>
     </section>
-    <section class="portfolio">
+    <section class="portfolio" id="portfolio-id">
       <div class="portfolio__container container">
         <h3 class="portfolio__title">Ознакомьтесь с моим портфолио</h3>
         <p class="portfolio__text">Вот что я делал в прошлом</p>
@@ -192,7 +242,7 @@
         </ul>
       </div>
     </section>
-    <section class="contacts">
+    <section class="contacts" id="contacts-id">
       <div class="contacts__container container">
         <h3>Мои контакты</h3>
         <p>У вас есть какие-либо вопросы?</p>
@@ -201,12 +251,12 @@
         <p>Не стесняйтесь обращаться ко мне!</p>
         <ul class="contacts__list contact">
           <li class="contact__item">
-            <a class="contact__link" href="https://t.me/NicoEKX" target="_blank">
+            <a class="contact__link contact__link--tg" href="https://t.me/NicoEKX" target="_blank">
               <span class="visually-hidden">Телеграмм</span>
             </a>
           </li>
           <li class="contact__item">
-            <a class="contact__link" href="mailto:evik695@gmail.com">
+            <a class="contact__link contact__link--gmail" href="mailto:evik695@gmail.com">
               <span class="visually-hidden">G-mail</span>
             </a>
           </li>

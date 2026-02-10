@@ -1,0 +1,116 @@
+@import "/src/style/common/variables.scss";
+@import "/src/style/common/mixin.scss";
+
+.header__container {
+  padding: 25px;
+
+  @media (max-width: $mobile-576) {
+    padding: 15px;
+  }
+}
+
+.header__nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+
+  @media (max-width: $mobile-576) {
+    position: relative;
+    padding: 20px;
+    flex-direction: column;
+  }
+}
+
+.header__nav--open .header__button-theme,
+.header__nav--open .header__list {
+  transform: translateX(0);
+}
+
+.header__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  font-weight: 700;
+  line-height: 150%;
+  text-transform: uppercase;
+
+  @media (max-width: $tablet-795) {
+    justify-content: center;
+    gap: 14px;
+  }
+
+  @media (max-width: $mobile-576) {
+    flex-direction: column;
+    align-items: center;
+    position: fixed;
+    inset: 0;
+    transform: translateX(-150%);
+    transition: all 0.5s;
+    background-color: #6eceb2;
+    gap: 20px;
+  }
+}
+
+.heacder__link {
+  padding: 10px;
+  color: $black;
+  text-decoration: none;
+  &:hover {
+    opacity: 0.5;
+  }
+
+  @media (max-width: $tablet-795) {
+    padding: 5px;
+    font-size: 20px;
+  }
+}
+
+.header__button-theme {
+  @include button-reset($black);
+
+  padding: 5px;
+
+  @media (max-width: $mobile-576) {
+    position: fixed;
+    left: 0;
+    right: 0;
+    transform: translateX(-150%);
+    transition: all 0.5s;
+  }
+}
+
+.header__button-theme-svg {
+  stroke: $black;
+
+  &:hover {
+    opacity: 0.5;
+  }
+
+  @media (max-width: $mobile-576) {
+    width: 34px;
+    height: 34px;
+  }
+}
+
+.header__button-menu {
+  @include button-reset($black);
+  display: none;
+
+  @media (max-width: $mobile-576) {
+    position: absolute;
+    left: 0;
+    display: block;
+    background-image: url("/src/icons/openMenu.svg");
+    width: 24px;
+    height: 24px;
+    z-index: 2;
+  }
+}
+
+.header__nav--open .header__button-menu {
+  width: 24px;
+  height: 24px;
+  background-image: url("/src/icons/closedMenu.svg");
+  background-repeat: no-repeat;
+}
